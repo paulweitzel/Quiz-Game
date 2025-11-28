@@ -1,0 +1,499 @@
+﻿Chapter 2 – Sole Proprietorships (5 questions)
+What is the legal distinction between a sole proprietorship and its owner?
+They are separate legal entities
+The business is a separate taxable entity but not a separate legal entity
+They are legally indistinguishable
+They are separate legal entities but share tax liability
+Best Bike Co. is owned entirely by Alex. She has complete control over all business decisions and reports profits on her personal tax return. What type of entity is Best Bike Co.?
+Partnership
+Sole proprietorship
+Limited liability company
+Corporation
+Which of the following is required to form a sole proprietorship?
+Filing articles of organization with the state
+Filing a certificate of incorporation with the secretary of state
+Registering with the IRS before starting business
+Nothing other than beginning to operate the business
+In a sole proprietorship, if the business is sued for breach of contract, the owner’s:
+Personal assets are protected by limited liability
+Liability is capped at the amount invested in the business
+Personal assets may be used to satisfy the judgment
+Liability depends on whether the owner acted in good faith
+Which of the following statements about licenses and permits for sole proprietorships is TRUE?
+They are not necessary because the business is unincorporated
+They are required by some states but never by local governments
+They are distinct from entity formation and may be required to operate legally
+They are optional unless the business earns more than $10,000 annually
+Chapter 3 – Agency (56 questions)
+Which of the following is always required for an agency relationship to exist?
+A written contract between the parties
+Mutual consent that the agent will act on the principal’s behalf and subject to their control
+Payment of consideration to the agent
+Filing with the secretary of state
+Which of the following scenarios is most likely to create an agency relationship?
+You tell someone to negotiate a contract for you, and they agree to do so
+You give your friend advice on how to bargain with a car dealership for a car you’re interested in buying
+A cashier at a store sells you a bicycle in the ordinary course of their employment
+You loan your neighbor your lawnmower, and they agree to cut your lawn while using it
+Which element distinguishes actual authority from apparent authority?
+The agent’s belief about the principal’s intent
+The third party’s reasonable belief based on the principal’s manifestations
+The principal’s subjective desire to control the agent
+The scope of the agent’s job title
+Which of the following is NOT an example of implied actual authority?
+An employee ordering office supplies necessary for their job
+A store manager hiring seasonal workers without explicit permission but as part of regular operations
+A real estate agent signing a purchase agreement without express authorization when urgent circumstances require it
+An agent independently deciding to sell the principal’s property at half price for personal gain
+A principal tells a supplier that her assistant “handles all purchasing decisions.” The assistant orders $50,000 of equipment. Later, the principal claims the assistant lacked actual authority. What is the likely result?
+The order is binding under apparent authority
+The order is binding only if there was written authorization
+The order is binding only if the assistant had prior purchasing experience
+The order is not binding because the assistant lacked actual authority
+Which of the following best describes ratification?
+A principal’s advance consent to acts the agent may perform
+A principal’s express or implied approval of an act already performed on their behalf
+A court’s declaration that an agency relationship exists
+An agent’s agreement to expand their duties
+Ratification requires that:
+The principal, with knowledge of all material facts, affirms, the act and had capacity to authorize it at the time of the original act 
+The agent expressly intended to bind the principal when acting, even if the principal was undisclosed
+The principal accepts the benefits of the transaction, regardless of whether they knew all the material facts
+The third party justifiably relies on the agent’s apparent authority at the time of the transaction
+A restaurant owner allows her manager to negotiate contracts with suppliers but never allows equipment purchases. If the manager buys a new oven and the supplier reasonably believes the manager had such authority, what applies?
+No authority of any kind applies
+Apparent authority applies, binding the principal
+Only actual authority applies
+Ratification applies automatically
+Which of the following is an example of express actual authority?
+A written employment agreement granting an agent power to sign contracts
+An agent ordering supplies because it’s necessary for their job
+A principal accepting benefits from an agent’s unauthorized contract
+A third party assuming an agent has power because of job title
+Which of the following is NOT a requirement for apparent authority?
+A manifestation by the principal to the third party
+A reasonable belief by the third party
+An agreement between the principal and agent
+A causal connection between the manifestation and the belief
+Which of the following is not a fiduciary duty owed by an agent to a principal?
+Duty of loyalty
+Duty of care
+Duty of disclosure
+Duty of indemnification
+An agent secretly accepts a payment from a supplier for choosing that supplier over others. Which fiduciary duty has the agent breached?
+Duty of care
+Duty of loyalty
+Duty to obey instructions
+Duty of disclosure
+Which of the following best describes the agent’s duty of care?
+Acting solely for the benefit of the principal in matters connected to the agency
+Exercising the care, competence, and diligence normally exercised by agents in similar circumstances
+Obeying the principal’s instructions as given
+Disclosing all relevant information to the principal
+An agent negotiates a deal within her authority but fails to inform the principal about an important contractual deadline. This is most likely a breach of:
+Duty of loyalty
+Duty of care
+Duty of disclosure
+Duty to indemnify
+Samantha is a talent agent for a well-known musician, Alex. As part of her role, Samantha receives information about Alex’s upcoming album, including unreleased song lyrics and the planned release date. Without Alex’s permission, Samantha tells a journalist friend about the release date in exchange for favorable coverage of another one of her clients. The journalist publishes the information, leading Alex to lose a lucrative announcement deal with a major streaming service. Which duty did Samantha most likely breach?
+She breached the duty of loyalty by competing with the principal’s interests
+She breached the duty of care by negligently disclosing information
+She breached the duty of confidentiality by using the principal’s information for her own purposes
+She breached the duty to obey lawful instructions by failing to follow the principal’s directives
+Which of the following is a duty owed by a principal to an agent?
+Duty of loyalty
+Duty to provide information
+Duty to act reasonably to provide compensation and reimbursement
+Duty to act in the agent’s sole interest
+A principal agrees to indemnify an agent for expenses, but refuses to pay for losses caused when the agent acted outside the scope of their authority. Is this permissible?
+Yes, because indemnification applies only to acts within the scope of authority
+Yes, because agents can recover only for intentional acts
+No, because indemnification always applies
+No, because the principal had consented to the agency relationship
+A principal authorizes an agent to negotiate a deal, but the agent signs a contract with terms the principal expressly forbade. Who is liable on the contract?
+Only the principal
+Only the agent
+Both the principal and agent
+Neither, unless ratification occurs
+If an agent acts within actual authority and signs a contract on behalf of a disclosed principal, who is liable to the third party?
+Only the principal
+Only the agent
+Both principal and agent jointly
+Neither principal nor agent
+An agent signs a contract without authority, but the principal later learns of it and accepts the benefits. What is the effect?
+The contract is void
+The contract is binding through ratification
+The contract is binding only on the agent
+The contract is binding only if the third party agrees in writing
+Under the doctrine of respondeat superior, a principal is most likely liable for an agent’s tort when:
+The tort was committed within the scope of employment
+The tort was intentional, regardless of scope
+The principal expressly authorized the tort
+The agent was an independent contractor
+Which factor is least relevant in determining whether an agent’s act is within the scope of employment?
+Whether the act was of the kind the agent was employed to perform
+Whether the act occurred substantially within authorized time and space limits
+Whether the act was motivated at least in part by serving the principal
+Whether the agent believed the act was morally justified
+A delivery driver deviates slightly from his route to get coffee and negligently injures a pedestrian. Which is most accurate?
+The principal is likely liable under respondeat superior because the detour was minor
+The principal is not liable because the driver deviated from his route
+The principal is liable only if the driver had apparent authority
+The principal is not liable because coffee is a personal errand
+Which of the following is generally true about an agent’s personal liability for their own torts?
+Agents are liable only if acting outside the scope of employment
+Agents are always liable for their own torts, regardless of scope
+Agents are liable only if the principal directs the tort
+Agents are never liable if the principal is also liable
+When is a principal generally not liable for the torts of an independent contractor?
+When the tort was committed within the contracted work
+When the work involved inherently dangerous activities
+When the principal retained control over the manner of performance
+When the work is non-delegable by law
+A principal is disclosed when:
+The third party knows the agent is acting for a principal but not the principal’s identity
+The third party has no knowledge of a principal
+The third party knows the agent is acting for a principal and knows the principal’s identity
+The agent expressly refuses to name the principal
+If an agent acts within authority for an undisclosed principal, who is liable on the contract?
+Only the agent
+Only the principal
+Both the agent and principal
+Neither
+A partially disclosed principal (or unidentified principal) is one where:
+The third party knows of the principal’s existence but not identity
+The third party knows neither existence nor identity
+The third party knows the principal’s identity but not existence
+The agent hides the principal intentionally
+Which statement about an undisclosed principal is correct?
+The principal cannot enforce the contract against the third party
+The agent is never liable to the third party
+The principal can enforce the contract as long as the agent acted with authority
+The principal can only enforce if the agent had apparent authority
+An agent acting for an undisclosed principal signs a contract. The third party later discovers the principal’s identity. What happens to the third party’s rights?
+They can hold only the principal liable
+They can hold only the agent liable
+They may hold either the principal or the agent liable
+They must rescind the contract
+Which of the following events will automatically terminate an agency relationship?
+A disagreement between principal and agent
+The principal’s revocation of authority
+The death of either the principal or the agent
+The agent’s failure to meet a sales target
+Which of the following best describes termination by mutual agreement?
+Either party may terminate at will without notice
+Both principal and agent agree to end the relationship, ending authority immediately
+The principal must provide a written notice
+It only occurs upon contract breach
+Which of the following is most likely a termination by operation of law?
+A principal decides they no longer need the agent’s services
+A court appoints a guardian for a principal who has lost capacity
+A principal sends an email ending the agent’s authority
+The agent refuses to perform certain duties
+Which of the following statements is true regarding notice of termination?
+Third parties must always be notified in writing
+No notice is required if the agency relationship ends by operation of law
+Notice is required only for disclosed principals
+Agents are required to notify all prior customers themselves
+Which of the following is NOT a recognized way an agency can end?
+Mutual consent
+Completion of the agreed-upon purpose
+Expiration of a stated term
+Continued performance without the principal’s consent
+An agent’s apparent authority ends when:
+The principal notifies the agent of termination
+The principal notifies third parties who have dealt with the agent
+The agent stops working for the principal
+The agent returns all property to the principal
+If a principal terminates an agent but fails to give notice to third parties who have previously dealt with the agent, which risk remains?
+The agent regains actual authority
+The agent gains implied authority to wind up affairs
+The agent retains apparent authority with respect to those third parties
+The principal cannot terminate the relationship without cause
+Which of the following is most accurate about agency relationships?
+They require a written agreement for enforceability
+They require consideration by both parties
+They require state registration to be valid
+They may be created even without the intent to form an agency relationship
+If an agency relationship is created for a fixed term but the principal revokes authority before the term ends, the agency relationship:
+Ends, but the principal may be liable for breach of contract
+Continues until the term expires
+Can only end by mutual agreement
+Continues if the agent disagrees with termination
+Which of the following is true about agency authority after termination?
+Actual authority ends immediately upon termination, but apparent authority may continue until third parties receive notice
+Both actual and apparent authority end immediately
+Apparent authority continues indefinitely regardless of notice
+Actual authority continues until expressly revoked in writing
+Sara, owner of CycleWorks, authorizes her purchasing manager, Tom, to buy bike parts as her agent. Tom accepts a $10,000 bribe from GearCorp to purchase defective chains, hiding the defect from Sara. When Sara discovers the defect and the bribe, she sues to rescind the contract, but GearCorp argues that Tom’s knowledge of the defect is imputed to CycleWorks. What is the best outcome for CycleWorks’ recission claim?
+Rescission is unavailable because Tom’s knowledge is always imputed to CycleWorks
+Rescission is available only if Tom returns the bribe to CycleWorks first
+Rescission is unavailable because the adverse-interest exception does not apply in agency law
+Rescission is available because the adverse-interest exception prevents imputing Tom’s knowledge, as GearCorp participated in the bribe
+D, an undisclosed principal, hires A as a purchasing agent to buy a machine for up to $100,000. A signs a contract with Seller for $120,000, without revealing D’s existence. D refuses to perform, claiming A exceeded their instructions. What result?
+D is not bound because A exceeded actual authority
+D is bound because A’s act was within the scope of actual authority, despite violating D’s instructions
+D is not bound unless Seller can prove apparent authority
+D is bound only if A had express written authority
+A, without authority, signs a contract on behalf of P. P dies before learning of the contract; P’s executor then “ratifies” to obtain the goods at the favorable price. Is the ratification effective?
+Yes, because ratification can be done by successors
+Yes, because ratification relates back to the time of the act
+No, because the principal must exist and have capacity at ratification
+No, because the third party must consent to any ratification after death
+P fires A for cause on Monday and emails A that all authority is terminated. P does not notify Vendor X, who has repeatedly dealt with A. On Wednesday, A orders inventory from X in P’s name; X has no knowledge of the firing. Binding effect?
+Not binding—actual authority ended Monday
+Not binding—apparent authority ends automatically upon firing
+Binding—apparent authority persists as to prior counterparties until they receive notice
+Binding only if A also had implied authority
+P authorizes A “to run the warehouse and hire any necessary assistants.” A hires S as a loader. Acting negligently during a delivery within assigned hours, S injures a bystander. Which is most accurate regarding P’s tort liability?
+P is not liable because S is A’s employee, not P’s
+P is liable vicariously if S is a properly appointed subagent acting within the scope of employment
+P is liable only if P expressly approved S by name
+P is never liable for a subagent’s torts
+Broker B secretly represents both Seller and Buyer in the same transaction without either’s informed consent, steering the deal to a buyer who promises B a bonus. After closing, Seller learns of B’s dual role and seeks remedies. Which is most accurate?
+Seller has no remedy because the sale closed
+Seller may rescind or seek disgorgement/forfeiture of B’s compensation for breach of loyalty
+Seller’s sole remedy is damages equal to the bonus
+Seller must ratify because the price was fair
+For months, P hears that A has been holding himself out as “VP, P Corp.” at trade shows. P never corrects the misimpression and does not contact attendees, though P knows A has no such title. T, relying on that status, contracts with A. P denies liability. Best analysis?
+P is not liable absent actual authority
+P is liable under apparent authority because A said he was a VP
+P is liable under agency by estoppel due to P’s failure to correct a known misimpression causing T’s justifiable reliance
+P is not liable because titles cannot create authority
+Truck driver A, employed by P, makes a 20-mile detour to visit a friend during a delivery (a frolic). While driving directly back to resume the delivery, A negligently causes an accident. Is P vicariously liable?
+Yes, because once A resumed the employer’s business, liability reattaches Yes, because any personal errand is within scope
+No, because any deviation is a frolic that bars liability
+Yes, because any personal errand is within scope
+No, because returning from a frolic is still a frolic until arrival at the warehouse
+Lila, a purchasing agent for TechCorp, signs a contract “Lila Smith, Agent” to buy $50,000 in computer parts from SupplierCo, stating she represents a company but not naming TechCorp. SupplierCo delivers the parts, but neither Lila nor TechCorp pays. SupplierCo sues upon identifying TechCorp as the principal. Who is liable?
+Only TechCorp, because Lila signed as an agent for a company
+Only Lila, because SupplierCo initially knew only her identity
+Both TechCorp and Lila, because TechCorp was an unidentified principal
+Neither, because the contract is unenforceable without a named principal
+Ella, a sales agent for TechTrend, accesses a password-protected customer list during her employment. After TechTrend terminates her, Ella uses the list to solicit TechTrend’s clients for her new business. TechTrend sues Ella for breaching her agency duties. Which statement best describes Ella’s liability?
+Ella is not liable because her duty of loyalty ended upon termination
+Ella is liable for breaching her continuing duty not to use TechTrend’s confidential information for personal gain
+Ella is not liable unless she used the list during her employment with TechTrend
+Ella is not liable because she can freely use information learned during her employment
+In an agency relationship where the principal authorizes an agent to manage a retail store but expressly prohibits the agent from hiring subagents, the agent nonetheless appoints a subagent to handle inventory; if the subagent negligently damages goods while performing inventory tasks, is the principal vicariously liable for the subagent's tort?
+No, because the agent lacked authority to appoint the subagent
+Yes, because subagents are always considered agents of the principal
+Yes, but only if the subagent was paid by the principal directly
+No, unless the principal ratified the subagent's appointment
+A principal hires an agent to negotiate a complex real estate deal and grants the agent express authority to appoint subagents for specialized tasks like legal review; the agent appoints a subagent who exceeds their delegated scope and binds the principal to an unfavorable term. What is the principal's recourse against the agent?
+The principal has no recourse, as subagents act independently
+The principal is estopped from denying the subagent's authority
+The principal must ratify the subagent's actions to maintain the deal
+The principal can seek indemnity from the agent for losses caused by the subagent's unauthorized acts
+Two co-principals jointly appoint an agent to sell a co-owned property, but one principal terminates the agency relationship midway through negotiations; what is the effect on the agent's authority to act for the remaining principal?
+The agent's authority ends entirely, as termination by one coprincipal affects the joint relationship
+The agent's authority continues fully for both principals
+The agent's authority persists only for the terminating principal
+The agent's authority is suspended until ratification by both
+An agent serves two coprincipals with aligned interests in a joint venture but encounters a situation where one principal's preferred action would harm the other; what must the agent do to avoid breaching fiduciary duties?
+Proceed with the action favoring the principal who appointed them first
+Disclose the conflict and seek ratification from one principal
+Withdraw from representing both coprincipals if their interests diverge
+Act in the best interest of the joint venture regardless of harm
+A principal appoints an agent to manage a golf course with express instructions not to purchase fertilizer, but the agent buys fertilizer from a supplier, believing it necessary for the golf course’s operations; if the supplier reasonably relies on the agent's position, is the principal bound by the contract under inherent authority?
+No, because express instructions limit this type of authority
+Yes, but only if the agent had apparent authority
+No, unless the principal ratifies the purchase
+Yes, as inherent authority protects third parties dealing with agents in customary roles
+Distinguish inherent authority from apparent authority in a scenario where an agent's act exceeds private instructions but aligns with the customary powers of their position, benefiting a third party unaware of the limits.
+Inherent authority requires the third party's reasonable belief based on the principal's manifestations, while apparent authority does not
+Apparent authority derives from the principal's manifestations, while inherent authority stems solely from the agency relation for third-party protection
+Inherent authority applies only to disclosed principals, while apparent authority applies to undisclosed principals
+Apparent authority protects the principal, while inherent authority protects the agent
+Chapter 4 – Partnerships ([__] questions)
+Under the Revised Uniform Partnership Act (RUPA), what is the minimum requirement to form a general partnership?
+ Filing a certificate of partnership with the state
+A written agreement signed by all partners
+Two or more individuals or entities carrying on a business for profit 
+Registration with the IRS and a state agency
+If Biker Bob joins Best Bike Co. as a partner without a partnership agreement, how are profits presumed to be shared under RUPA?
+Based on each partner’s initial capital contribution 
+Equally among all partners 
+Proportionally to each partner’s time spent working
+Based on a per-share ownership basis
+If a partner in a general partnership commits a tort while acting in the ordinary course of business, who is liable under RUPA?
+Only the partner who committed the tort
+Only the partnership, with no personal liability for partners 
+The partnership, but only if the other partners approve
+The partnership, with partners jointly and severally liable for unpaid debts
+Under RUPA, who owns the property acquired by a partnership?
+The partnership as a separate legal entity
+The individual partners in proportion to their contributions
+The partner who negotiated the purchase
+The partners equally regardless of contribution 
+If Biker Bob, acting within the ordinary course of Best Bike Co.’s business, signs a contract to purchase inventory without your consent, what is the legal effect under RUPA?
+The contract is void due to lack of unanimous partner consent
+The contract binds the partnership
+The contract is enforceable only against Bob personally
+The contract requires ratification by all partners to be valid 
+Taylor works with Jordan at a small auto repair shop. Jordan owns the building and tools, handles all customer billing, and signs contracts. Taylor repairs cars and is paid 25% of the net profits after expenses are deducted. No taxes are withheld, and Taylor occasionally approves major purchases. When the business faces a lawsuit, Jordan insists Taylor is “just an employee.” Which is most accurate?
+Taylor is an employee because he contributed only labor, not capital
+Taylor is a partner because sharing net profits is prima facie evidence of partnership
+Taylor is not a partner because the parties never used the word “partnership”
+Taylor is an independent contractor because Jordan owns the building and tools
+Maria and Dev run a landscaping business. Maria provides the truck, tools, and financing, while Dev performs all the on-site work. They agree Dev will receive “20% commission” from revenues after deducting expenses like gas, materials, and insurance. Profits are irregularly distributed and sometimes reinvested in equipment. When sued by a supplier, Maria argues Dev is not a partner. Which fact most strongly suggests a partnership?
+Dev’s payment is tied to profits, not gross revenues
+Dev does not appear on the business’s loan agreements
+The parties never discussed how to divide losses
+The agreement called Dev’s share a “commission”
+Chris and Morgan run a catering service. Chris owns the kitchen and pays suppliers. Morgan manages the cooking staff and receives 30% of the profits after expenses. They never signed a partnership agreement and file no partnership tax returns. When Morgan claims partnership rights, Chris insists she is just an employee on profit-based wages. Which is the best analysis?
+No partnership exists because partnership tax returns were never filed
+A partnership exists because profit-sharing and joint management show co-ownership
+No partnership exists because they never signed an agreement
+Morgan is only an employee because she provided labor, but not capital
+Alex owns a bakery but hires Dana to manage daily operations. Dana receives 20% of gross sales, paid weekly. Dana has no role in financial decisions and her pay is not reduced by expenses. When the bakery is sued for unpaid debts, a creditor argues Dana is a partner. Which is the best answer?
+Dana is a partner because she received a share of profits
+Dana is a partner because she managed operations
+Dana is not a partner because she received a percentage of gross sales, not net profits
+Dana is not a partner because she contributed only labor
+Two musicians, Riley and Ash, agree to tour together. Riley handles booking shows, contracts with venues, and finances. Ash performs, manages the band, and receives “half of whatever’s left after expenses.” They never discuss losses, never sign an agreement, and Riley often refers to Ash on stage as “my partner.” Later, a venue sues both for breach of contract. Ash claims he is only Riley’s employee.
+Which is the best prediction of how a court would classify their relationship?
+They are partners, because Riley called Ash his “partner” publicly
+They are not partners, because they never expressly agreed to share losses
+They are not partners, because Riley alone signed venue contracts
+They are partners, because sharing net profits and joint management indicates intent to co-own a business
+A comedian joins a touring troupe. She is promised 20% of net ticket revenue from performances. The troupe leader makes all decisions about venues, advertising, and membership. The comedian has no formal vote but sometimes suggests set lists, which are occasionally adopted. Taxes are reported on a W-2. When she sues for dissolution of an alleged partnership, which fact most undermines her claim that she was a partner?
+She contributed no capital to the troupe
+She was paid through a W-2 as an employee
+She occasionally suggested creative choices that were adopted
+She received a share of net profits rather than gross revenue
+A chef joins a restaurant collective. She is promised “an equal cut of all profits,” but the head restaurateur reserves all authority over hiring, firing, and finances. The chef sues, arguing she is a partner. Which is the best legal response under partnership doctrine?
+Profit-sharing is sufficient on its own to establish partnership
+The absence of an express loss-sharing clause defeats partnership
+Without any right to participate in control, profit-sharing may reflect wages rather than ownership
+Calling herself a “partner” to customers creates estoppel liability, which makes her a partner
+An actor in a small theater troupe receives 25% of net show revenues. The director alone chooses plays, casts roles, and handles contracts. However, the actor occasionally negotiates with venues on the director’s behalf, but only when asked. If the actor sues claiming partnership status, which fact is most likely to persuade a court against finding a partnership?
+Receiving 25% of net revenues demonstrates a sharing of profits
+Being referred to publicly as a “member” suggests co-ownership
+The absence of an explicit loss-sharing agreement shows no intent to be partners
+The actor’s occasional negotiation duties show only agency, not co-ownership
+A songwriter is promised 30% of net publishing royalties from songs he contributes. The bandleader controls all contracts, tours, and personnel decisions. The songwriter never signed an agreement and is called a “member of the band” in publicity. Which is the strongest basis for rejecting his partnership claim?
+Sharing royalties can be construed as wages for services
+Profit-sharing conclusively proves partnership
+Labels in publicity are controlling evidence of partnership
+Lack of a written agreement bars partnership formation
+A photographer is promised 20% of profits from a gallery’s exhibits. He creates promotional content and helps run social media. He is never consulted on gallery finances, leases, or contracts. When disputes arise, the owner reduces his cut to 10% without negotiation. Which fact most strongly undermines his claim of being a partner rather than an employee?
+The gallery owner unilaterally reduced his profit share from 20% to 10%
+He contributed only labor and no capital to the business
+He participated in profit-sharing tied to gallery revenues
+He was never formally given the title “co-owner” or “partner”
+A retiree works for his son-in-law’s construction supply company. He receives a steady monthly payment called a “share,” helps oversee inventory, but files W-2s showing wages. The company’s tax returns show no allocations to him. He later claims partnership status. Which fact most strongly defeats his claim?
+He contributed labor but no capital to the business
+He occasionally gave advice on supply contracts
+The payments to him were reported as wages on tax forms
+He referred to himself in casual conversation as “one of the owners”
+Suppose the retiree had sometimes covered short-term expenses for the business and was repaid with interest, while still receiving his monthly “share.” How does this affect his partnership claim?
+It strengthens his claim, since contributing loans proves co-ownership
+It weakens his claim, since repayment with interest suggests he acted as a creditor, not co-owner
+It is irrelevant, since loans cannot be considered when assessing partnership factors
+It automatically creates a presumption of partnership under partnership statutes
+Ralph claims he was Susie’s partner because he worked full-time in her bar, was allowed to take money from the register for personal expenses, and no taxes were withheld from his payments. Which is the best analysis?
+These facts establish partnership because withholding and payroll records prove employment status, not co-ownership
+These facts suggest an unusual employment arrangement, but absent evidence of shared control or intent, they do not establish partnership
+These facts prove partnership because participation in profits is prima facie evidence of partnership
+These facts prove partnership because failure to withhold taxes demonstrates Bertha’s intent to avoid treating Otto as an employee
+Imagine Ralph had paid for part of the bar’s remodeling out of his personal funds, with no written agreement for repayment. Years later, he claims this shows co-ownership. Which is most accurate?
+His contribution of funds necessarily establishes partnership
+His contribution shows intent to invest, which overrides the absence of formal agreement
+His contribution plus his role as bartender conclusively shows a partnership
+His contribution is consistent with either partnership or a loan; absent evidence of shared control, it does not prove partnership
+Two individuals each claim they were “partners” in businesses owned and operated by others. In both situations, the alleged partners: (1) worked in the business for years, (2) received money labeled as “shares” or drawn from revenues, and (3) had close personal relationships with the business owner. Which fact, if established, most strongly undermines their claims of partnership?
+The money they received was consistently reported as wages on tax forms, with no partnership tax filings
+They did not contribute any capital at the outset of the business
+They were not formally listed as owners of real estate or other business assets
+Their compensation varied depending on the business’s revenue in a given year
+Jordan and Casey form a partnership to run a consulting firm. Jordan contributes $200,000 in cash while Casey contributes only services. Their agreement is silent on allocation of profits and losses. In the first year, the partnership suffers a $100,000 loss. Which is the most accurate outcome under default rules?
+Jordan bears the entire loss since Casey contributed no capital
+Jordan and Casey split the $100,000 loss equally
+Casey bears no loss because she contributed only services
+The loss is divided based on their relative contributions ($200,000 to $0)
+Two architects, Sam and Priya, start a design partnership. They shake hands on a deal: Sam contributes $200,000 in capital, Priya contributes only her design skills. They say nothing about profits or losses. After two years, the partnership collapses with $150,000 in losses. Priya argues she should not bear any losses since she never put in capital. Which is the best legal outcome?
+Priya is correct; service-only partners do not bear losses under default rules
+Courts will refuse to recognize a partnership since Priya contributed no money
+Losses follow capital contributions, so Sam bears the full $150,000
+Losses are shared equally unless otherwise agreed, so Priya bears half
+Alex and Dana form a partnership but only write: “Profits shall be shared 75% to Alex and 25% to Dana.” They are silent on losses. The firm soon incurs substantial debt. Dana insists she can’t be charged with 25% of the losses because the agreement doesn’t mention them. Which is the best legal resolution?
+Alex bears all the losses because he has the larger profit share
+Losses default to equal division unless expressly allocated
+Losses follow the profit split — Dana owes 25%
+Losses are unenforceable here because the agreement was silent
+Taylor and Morgan operate a café as partners. The agreement specifies that Morgan will receive a $50,000 “salary” each year, and that “profits will be split equally.” After Year 1, the café breaks even — no profits, no losses. Morgan demands $50,000, insisting it was guaranteed. How should a court resolve this?
+Morgan is entitled to $50,000, because the partners expressly agreed to it
+Morgan gets $25,000, since “salary” is interpreted as a profit draw
+Morgan is not entitled to $50,000, because partners have no default right to salaries
+Morgan is entitled to payment only if the partnership has enough profits to cover it
+Jordan and Casey form a partnership. They agree to split profits and losses equally but do not address salaries. In Year 1, the partnership earns $60,000 in profits. Jordan withdraws $20,000 during the year for personal use. Casey withdraws nothing. At year-end, the partners decide to distribute the remaining profits. What are the balances of the partners’ capital accounts at the end of Year 1?
+Jordan $40,000; Casey $20,000
+Jordan $20,000; Casey $20,000
+Jordan $30,000; Casey $30,000
+Jordan $10,000; Casey $30,000
+A partnership agreement is silent on compensation and allocations. The firm earns $40,000 profit. Sam argues he should receive a “guaranteed payment” of $10,000 because he manages day-to-day operations while Riley only contributed capital and does not work in the business. The partners dispute how this affects their capital accounts. Assume the default rules apply. How should the $40,000 be reflected in the capital accounts?
+Sam $30,000; Riley $10,000 (Sam gets his “guaranteed payment” first, remainder split)
+Sam $20,000; Riley $20,000 (profits split equally, no salary unless agreed)
+Sam $25,000; Riley $15,000 (split based on labor vs. capital contributions)
+Sam $40,000; Riley $0 (labor counts as entire contribution when other partner is passive)
+Under the default rules of RUPA, which of the following provisions cannot be waived or eliminated by a partnership agreement?
+A partner’s right to manage the business on a one-partner-one-vote basis
+A partner’s right to receive profits equally absent agreement
+A partner’s duty of loyalty
+A partner’s power to dissolve the partnership
+Nina and Omar run a general partnership selling bicycles. Without consulting Nina, Omar signs a contract purchasing helmets for resale. Nina had told Omar privately that she opposed expanding into helmets. Is the partnership bound?
+Yes, because helmet sales are within the ordinary course of the partnership’s business
+No, because Omar lacked actual authority and Nina objected
+Yes, but only if the supplier believed Omar had express approval
+No, because unanimous consent is required for all contracts
+A partnership runs a bookstore. Without informing the others, one partner signs a contract to sell the store building and use the proceeds to start a nightclub. Which best describes the situation?
+The sale binds the partnership because each partner is an agent
+The sale requires only a majority vote because it is not ordinary course
+The sale requires majority or unanimous consent because it is outside the ordinary course
+The sale is invalid unless ratified by creditors
+If a partner racks up gambling debts, can the creditors seize partnership assets?
+Yes, because partners are agents of the partnership
+No, because the partnership is a separate legal entity
+Yes, but only if the debts were incurred during the partnership
+No, unless creditors can prove fraud
+Liam and Chloe run a bakery partnership. Liam orders 50 pounds of flour on credit, even after Chloe told him not to. Chloe also privately told Liam she forbade additional purchases but never notified the supplier. The supplier delivers the flour. Who is liable on the contract?
+Liam personally, because Chloe restricted his actual authority
+Chloe personally, because she failed to notify the supplier
+Neither the partnership nor Liam, because Chloe prohibited the purchase
+The partnership, because purchases of flour are within the ordinary course of business
+Which of the following actions requires unanimous consent of the partners under default rules?
+Hiring a new employee
+Modifying the partnership agreement
+Purchasing new inventory
+Taking out a routine bank loan
+A client sues a law firm partnership after one partner negligently gives incorrect legal advice. The partnership has only $50,000 in assets, but the judgment is for $200,000. Which is true?
+Only the negligent partner is liable beyond partnership assets
+Only the managing partner is liable beyond the partnership
+Liability depends on whether the other partners approved the advice
+All partners are jointly and severally liable for the judgment
+Ravi and Mei form a partnership to run a flower shop. Mei wants to dissolve the partnership immediately, while Ravi insists that both must agree. Which is correct under the default rules?
+Mei can dissolve unilaterally, unless the partnership was for a definite duration
+Dissolution always requires unanimous consent
+Ravi is correct because dissolution is an extraordinary action
+Mei can dissolve, but she must first obtain creditor approval
+Which of the following provisions in a partnership agreement would be enforceable?
+Eliminating the duty of loyalty for one partner who contributes only capital but no labor
+Requiring partners to arbitrate disputes instead of going to court
+Restricting third-party creditors from enforcing contracts entered into by the partnership
+Prohibiting partners from accessing the books and records of the partnership
+Emma and Lucas are partners in a catering business. Emma, without consulting Lucas, signs a contract with a supplier for a bulk order of champagne. Lucas had previously told Emma not to make large purchases without his approval, and the supplier was aware of this restriction but went through with the transaction anyway. Which statement is most accurate under the default rules?
+The partnership is bound, because Emma acted within the ordinary course of business
+The partnership is bound only if Emma can show the purchase was reasonably necessary to the business
+The partnership is not bound, because the supplier knew Emma lacked authority to make the purchase
+The partnership is not bound, because unanimous consent is required for all large contracts.
+Ella and Jorge run a catering partnership. Jorge signs a contract to sell Ella’s personal car, claiming he is acting as “partner of the firm.” Which best describes liability?
+The partnership is bound because partners can bind it generally
+Ella is personally bound because Jorge purported to sell her property
+The partnership is not bound because Jorge acted outside partnership business
+Jorge and the buyer share joint liability for fraud
+Under RUPA § 103(b), which of the following may a partnership agreement validly do?
+Eliminate the duty of loyalty if all partners consent in writing
+Unreasonably reduce the duty of care so long as it is disclosed to all partners
+Eliminate the partnership’s obligation of good faith and fair dealing
+Specify that a partner may dissociate only upon unanimous approval of the other partner

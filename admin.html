@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Admin</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data/questions.js"></script>
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1>Admin Dashboard</h1>
+        <p>Aggregate counts by question and option.</p>
+      </div>
+      <div class="muted">Not linked from the quiz page.</div>
+    </header>
+
+    <section id="login-panel" class="panel admin-login">
+      <h2>Admin Access</h2>
+      <p class="muted">Enter the admin password to view stats. (Edit admin.js to change the password.)</p>
+      <form id="admin-login-form">
+        <input type="password" id="admin-password" placeholder="Admin password" required>
+        <button type="submit">View stats</button>
+      </form>
+    </section>
+
+    <section id="admin-content" class="panel hidden">
+      <div class="actions" style="margin-bottom: 12px;">
+        <button type="button" id="refresh-stats">Refresh</button>
+        <button type="button" class="secondary" id="export-csv">Export CSV</button>
+        <span class="muted">Data lives in this browser's local storage.</span>
+      </div>
+      <div id="stats-grid" class="stats-grid"></div>
+    </section>
+  </div>
+</body>
+</html>
