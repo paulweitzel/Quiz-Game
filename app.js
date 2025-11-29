@@ -1,13 +1,17 @@
 const QUESTIONS_PER_ROUND = 5;
 const STORAGE_KEY = "quizStats";
+const PROGRESS_KEY = "quizProgress";
+const MASTERED_STREAK_TARGET = 3;
 
 const questionContainer = document.getElementById("question-container");
 const quizForm = document.getElementById("quiz-form");
 const playAgainButton = document.getElementById("play-again");
 const resetStatsButton = document.getElementById("reset-stats");
 const scoreBanner = document.getElementById("score-banner");
+const submitButton = quizForm.querySelector("button[type='submit']");
 
 let currentQuestions = [];
+let progressState = loadProgress();
 
 function loadStats() {
   try {
@@ -23,13 +27,33 @@ function saveStats(stats) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
 }
 
+function loadProgress() {
+  try {
+    const raw = localStorage.getItem(PROGRESS_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch (err) {
+    console.error("Failed to load progress", err);
+    return {};
+  }
+}
+
+function saveProgress(progress) {
+  localStorage.setItem(PROGRESS_KEY, JSON.stringify(progress));
+}
+
 function pickRandomQuestions(count) {
-  const shuffled = [...QUESTIONS].sort(() => Math.random() - 0.5);
-  return shuffled.slice(0, count);
+  const available = QUESTIONS.filter((q) => !(progressState[q.id]?.mastered));
+  if (available.length === 0) return [];
+  const shuffled = [...available].sort(() => Math.random() - 0.5);
+  return shuffled.slice(0, Math.min(count, available.length));
 }
 
 function renderQuestions() {
   questionContainer.innerHTML = "";
+  if (!currentQuestions.length) {
+    questionContainer.innerHTML = `<div class="empty-state">You've mastered every question! Reset progress to practice again.</div>`;
+    return;
+  }
   currentQuestions.forEach((q, idx) => {
     const card = document.createElement("div");
     card.className = "question-card";
@@ -39,6 +63,13 @@ function renderQuestions() {
     qText.className = "question-text";
     qText.textContent = `${idx + 1}. ${q.question}`;
     card.appendChild(qText);
+
+    const progress = progressState[q.id] || { streak: 0, mastered: false };
+    const progressNote = document.createElement("div");
+    progressNote.className = `progress-note${progress.mastered ? " mastered" : ""}`;
+    const streakText = `${Math.min(progress.streak, MASTERED_STREAK_TARGET)} / ${MASTERED_STREAK_TARGET} correct in a row`;
+    progressNote.textContent = progress.mastered ? "Mastered and removed from rotation" : `Streak: ${streakText}`;
+    card.appendChild(progressNote);
 
     const optionsWrap = document.createElement("div");
     optionsWrap.className = "options";
@@ -79,7 +110,9 @@ function resetResults() {
 }
 
 function loadNewRound() {
+  progressState = loadProgress();
   currentQuestions = pickRandomQuestions(QUESTIONS_PER_ROUND);
+  submitButton.disabled = currentQuestions.length === 0;
   resetResults();
   renderQuestions();
 }
@@ -98,6 +131,23 @@ function recordStat(stats, questionId, selected, isCorrect) {
   stats[questionId] = stat;
 }
 
+function updateProgress(questionId, isCorrect) {
+  const base = { streak: 0, mastered: false };
+  const entry = { ...base, ...(progressState[questionId] || {}) };
+  if (entry.mastered) {
+    return entry;
+  }
+
+  entry.streak = isCorrect ? entry.streak + 1 : 0;
+  if (entry.streak >= MASTERED_STREAK_TARGET) {
+    entry.mastered = true;
+    entry.streak = MASTERED_STREAK_TARGET;
+  }
+
+  progressState[questionId] = entry;
+  return entry;
+}
+
 function handleSubmit(event) {
   event.preventDefault();
   const stats = loadStats();
@@ -112,6 +162,7 @@ function handleSubmit(event) {
     const isCorrect = chosen === q.correct;
     if (isCorrect) correctTotal += 1;
     recordStat(stats, q.id, chosen, isCorrect);
+    const progress = updateProgress(q.id, isCorrect);
 
     const resultBox = quizForm.querySelector(`.question-card[data-question-id='${q.id}'] .result`);
     resultBox.classList.remove("hidden");
@@ -119,10 +170,14 @@ function handleSubmit(event) {
     resultBox.classList.toggle("incorrect", !isCorrect);
     const status = isCorrect ? "Correct!" : `Incorrect. Correct answer: ${q.correct}`;
     const explanation = isCorrect ? "" : `<div class=\"explanation\">${q.explanation}</div>`;
-    resultBox.innerHTML = `${status}${explanation}`;
+    const mastery = progress.mastered
+      ? `<div class="mastery-note">Mastered! This question will drop out after this round.</div>`
+      : `<div class="mastery-note">Streak: ${progress.streak} / ${MASTERED_STREAK_TARGET} correct in a row</div>`;
+    resultBox.innerHTML = `${status}${explanation}${mastery}`;
   });
 
   saveStats(stats);
+  saveProgress(progressState);
   scoreBanner.classList.remove("hidden");
   scoreBanner.innerHTML = `<strong>Score:</strong> ${correctTotal} / ${currentQuestions.length}`;
 }
@@ -130,6 +185,9 @@ function handleSubmit(event) {
 function handleResetStats() {
   if (confirm("Reset stored stats? This clears all aggregated counts for this browser.")) {
     localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(PROGRESS_KEY);
+    progressState = loadProgress();
+    loadNewRound();
     alert("Stats cleared.");
   }
 }
